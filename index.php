@@ -209,7 +209,7 @@ $org=['@context'=>'https://schema.org','@type'=>'LocalBusiness','@id'=>$base.'/#
     <p>Vamos preparar algo especial juntos?</p>
 </section>
 
-<section class="wrap section prose narrow">
+<section class="wrap section prose narrow contact-content">
 
     <h2>Fale conosco pelo WhatsApp</h2>
 

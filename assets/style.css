@@ -178,3 +178,27 @@
         padding: 10px 12px;
     }
 }
+/* PÁGINA DE CONTATO */
+
+.contact-content {
+    text-align: center;
+    margin-inline: auto;
+}
+
+.contact-content h2,
+.contact-content h3,
+.contact-content p {
+    text-align: center;
+}
+
+.contact-content .button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+}
+
+.contact-content h3 {
+    margin-top: 35px;
+    margin-bottom: 12px;
+}
