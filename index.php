@@ -73,9 +73,8 @@ $org=['@context'=>'https://schema.org','@type'=>'LocalBusiness','@id'=>$base.'/#
 <section class="wrap section story-grid">
 
     <img src="/assets/img/chefa.png"
-         width="600"
-         height="1000"
-         alt="Cesta artesanal Degustarte BH com flores">
+     class="foto-chefa"
+     alt="Responsável pelo ateliê Degustarte BH">
 
     <div class="prose">
 
