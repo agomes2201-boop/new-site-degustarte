@@ -78,12 +78,23 @@ $org=['@context'=>'https://schema.org','@type'=>'LocalBusiness','@id'=>$base.'/#
     </a>
 
 </section>
-<section class="wrap section social social-v2" id="instagram">
+<!-- <section class="wrap section social social-v2" id="instagram">
 <div class="eyebrow">ACOMPANHE NOSSO DIA A DIA</div><p><a class="text-link" href="https://www.instagram.com/degustartebh/" target="_blank" rel="noopener">@degustartebh ↗</a></p>
 <?php if(!empty($set['instagram_id'])):?>
 <div class="social-widget" data-social-widget><div class="widget-placeholder" data-widget-placeholder><p>Veja as publicações recentes do nosso Instagram.</p><button type="button" class="button small" data-load-widgets>Exibir feed do Instagram</button><p class="muted" data-widget-status role="status">Ao ativar, serão carregadas as integrações externas configuradas (Google e/ou Instagram) pela Elfsight.</p></div><div class="elfsight-app-<?=e($set['instagram_id'])?>" data-elfsight-app-lazy></div></div>
 <?php else:?><div class="insta-grid"><?php foreach(array_slice($all,1,4) as $x):?><a href="https://www.instagram.com/degustartebh/" target="_blank" rel="noopener"><img loading="lazy" src="<?=e(img($x))?>" alt="<?=e($x['name'])?>"></a><?php endforeach;?></div><p class="muted">Seleção de fotos do catálogo.</p><?php endif;?>
-<a class="button outline" href="https://www.instagram.com/degustartebh/" target="_blank" rel="noopener">Seguir no Instagram ↗</a></section>
+<a class="button outline" href="https://www.instagram.com/degustartebh/" target="_blank" rel="noopener">Seguir no Instagram ↗</a></section> -->
+<section class="wrap section social social-v2" id="instagram">
+
+    <?php if (!empty($set['instagram_id'])): ?>
+
+        <div class="elfsight-app-<?=e($set['instagram_id'])?>"
+             data-elfsight-app-lazy>
+        </div>
+
+    <?php endif; ?>
+
+</section>
 <?php elseif($catalog):?>
 <section class="page-intro wrap"><div class="eyebrow">COLEÇÃO 2027</div><h1><?=e($cat?CATS[$cat]:'CATÁLOGO DE PRESENTES')?></h1><p>Escolha um presente especial.</p></section><section class="wrap section catalog"><div class="filters"><a class="chip <?=$cat===null?'selected':''?>" href="/catalogo">TODOS</a><?php foreach(CATS as $k=>$v):?><a class="chip <?=$cat===$k?'selected':''?>" href="/<?=e($k)?>"><?=e($v)?></a><?php endforeach;?><a class="chip" href="/adicionais">ADICIONAIS</a></div><form class="searchbar" action="<?=e($path)?>" method="get"><label class="search-field"><span>Buscar produto</span><input name="q" type="search" placeholder="Ex.: cesta com flor" value="<?=e($q)?>"></label><label><span>Ordenar por</span><select name="ordem"><option value="">Ordem do catálogo</option><option value="menor" <?=$sort==='menor'?'selected':''?>>Menor preço</option><option value="maior" <?=$sort==='maior'?'selected':''?>>Maior preço</option></select></label><button class="button small">Buscar</button></form><p class="muted"><?=count($filtered)?> produto(s)</p><div class="product-grid"><?php foreach($filtered as $x)card($x);?></div><?php if(!$filtered):?><p>Nenhum presente encontrado. <a href="/catalogo">Ver todo o catálogo.</a></p><?php endif;?></section>
 <?php elseif($p):$gallery=gallery($p);?>
