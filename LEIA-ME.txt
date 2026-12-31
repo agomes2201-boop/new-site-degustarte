@@ -1,0 +1,29 @@
+DEGUSTARTE BH — ATUALIZAÇÃO V2
+
+Esta atualização contém somente os arquivos necessários. Não reinstale o site.
+1. Faça commit das alterações locais e backup do banco na Hostinger.
+2. Copie index.php, app/bootstrap.php, admin/index.php, assets/site.js e
+   assets/catalogo-v2.css para a raiz pública do projeto (a pasta que já contém
+   index.php, admin, app e assets). Substitua os arquivos existentes quando solicitado.
+3. Não substitua app/config.php, uploads, assets/img, seed.json, .htaccess ou o banco.
+4. Execute git diff, confira a alteração e faça commit/push na branch que a Hostinger usa.
+5. No painel /admin/, acesse Adicionais. Crie um item de teste, edite, confira em
+   /adicionais e exclua somente esse item de teste.
+6. No painel /admin/?view=settings, cole o UUID ou código de incorporação dos widgets
+   Elfsight de Google Reviews e, opcionalmente, Instagram Feed. Salve. Na página inicial,
+   clique no botão para exibir conteúdo externo. Sem os IDs, os links ainda funcionam;
+   as fotos exibidas na seção Instagram são do catálogo, não do feed real.
+
+Banco: nenhuma migração necessária. Utiliza extras(id,name,price) e settings existentes.
+O CRUD de adicionais gerais é independente das opções textuais de cada produto.
+CSS: fotos inteiras com object-fit: contain; cards de produtos 4:5, categorias 1:1.
+A foto hero e as páginas de produto foram mantidas. A regra nova fica em catalogo-v2.css.
+
+Segurança: o config.php enviado contém credenciais e não está neste pacote. Troque a senha
+MySQL e a chave de instalação na Hostinger e atualize config.php apenas no servidor.
+Mantenha config.php fora do GitHub. Verifique que o deploy preserva configuração e uploads.
+
+Testes: PHP lint nos três PHP, node --check no JS, rotas públicas em demonstração via HTTP,
+32 produtos e 18 adicionais iniciais, CSS/HTML renderizado isoladamente no Chromium em
+390 e 1440 px, sem overflow horizontal nas páginas inicial e catálogo. O ambiente não possui
+PDO MySQL; CRUD autenticado e widgets reais dependem de validação na hospedagem.

@@ -1,0 +1,21 @@
+/* V2 — enquadramento integral das fotografias de produtos e categorias */
+.category img,
+.product-image img {
+    display: block;
+    width: 100%;
+    height: auto;
+    aspect-ratio: 4 / 5;
+    object-fit: contain;
+    object-position: center;
+    padding: clamp(4px, 1vw, 12px);
+    background: #f1e9df;
+}
+.category img { aspect-ratio: 1 / 1; }
+.category:hover img, .product-image:hover img { transform: none; }
+.category { display: flex; flex-direction: column; }
+.category > div { flex: 1; }
+.social-v2 .social-widget { margin: 24px auto; }
+.widget-placeholder { max-width: 680px; margin: 20px auto; padding: clamp(16px, 4vw, 32px); background: var(--paper); border: 1px solid var(--line); }
+.widget-placeholder .muted { margin: 12px 0 0; }
+.widget-placeholder[hidden] { display: none; }
+.social-v2 > .button { margin-top: 12px; }
