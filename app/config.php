@@ -5,4 +5,3 @@ return [
  // Gere uma chave longa aleatória e mantenha-a privada. Usada apenas para criar o primeiro administrador.
  'setup_key'=>'b44e69a2eaf125adb71f1b79737198566a90bf38f354c18da0d846d10dab5a6e',
 ];
-Afg#2020@100616
