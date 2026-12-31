@@ -17,7 +17,37 @@ $sort=is_string($_GET['ordem']??null)?$_GET['ordem']:'';if($sort==='menor')usort
 $org=['@context'=>'https://schema.org','@type'=>'LocalBusiness','@id'=>$base.'/#empresa','name'=>'Degustarte BH','url'=>$base,'image'=>$base.'/assets/img/logo.webp','telephone'=>'+55 31 99332-1520','address'=>['@type'=>'PostalAddress','streetAddress'=>'Rua Clarice Lispector, 81 – São João Batista','addressLocality'=>'Belo Horizonte','addressRegion'=>'MG','addressCountry'=>'BR'],'areaServed'=>'Belo Horizonte e região','sameAs'=>['https://www.instagram.com/degustartebh/']];
 ?><!doctype html><html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title><?=e($title)?> | Degustarte BH</title><meta name="description" content="<?=e($desc)?>"><meta name="robots" content="<?=$notFound||$preview||$q||$sort?'noindex,follow':'index,follow'?>"><link rel="canonical" href="<?=e($canonical)?>"><meta property="og:type" content="<?=$p?'product':'website'?>"><meta property="og:locale" content="pt_BR"><meta property="og:site_name" content="Degustarte BH"><meta property="og:title" content="<?=e($title)?>"><meta property="og:description" content="<?=e($desc)?>"><meta property="og:image" content="<?=e($og)?>"><meta property="og:url" content="<?=e($canonical)?>"><meta name="twitter:card" content="summary_large_image"><meta name="theme-color" content="#682a35"><link rel="icon" href="/assets/img/logo.webp"><link rel="stylesheet" href="/assets/style.css?v=3"><link rel="stylesheet" href="/assets/catalogo-v2.css?v=2"><script type="application/ld+json"><?=jsonld($org)?></script><?php if($p):$schema=['@context'=>'https://schema.org','@type'=>'Product','name'=>$p['name'],'description'=>implode(', ',lines($p['description'])),'image'=>array_map(fn($i)=>$base.'/'.$i,gallery($p)),'brand'=>['@type'=>'Brand','name'=>'Degustarte BH'],'url'=>$canonical];if(!$p['price_from'])$schema['offers']=['@type'=>'Offer','priceCurrency'=>'BRL','price'=>(string)$p['price'],'url'=>$canonical];?><script type="application/ld+json"><?=jsonld($schema)?></script><?php endif;?><script defer src="/assets/site.js?v=3"></script></head><body>
 <a class="skip" href="#main">Pular para conteúdo</a><div class="topline">Feito com carinho em Belo Horizonte <span>·</span> Entregas em BH e região</div>
-<header class="header"><div class="nav wrap"><a class="brand" href="/" aria-label="Degustarte BH — início"><img src="/assets/img/logo.webp" width="55" height="55" alt=""><span>Degustarte<small>CESTAS, BOX E PRESENTES</small></span></a><button class="menu-btn" type="button" aria-controls="menu" aria-expanded="false">Menu ☰</button><nav id="menu" aria-label="Principal"><a href="/">Início</a><a href="/catalogo">Catálogo</a><a href="/sobre-nos">Sobre nós</a><a href="/pagamentos-e-entregas">Entregas</a><a href="/contato">Contato</a></nav><a class="button small nav-cta" href="<?=e(wa())?>" target="_blank" rel="noopener">Encomendar ↗</a></div></header>
+<header class="header"><div class="nav wrap"><a class="brand" href="/" aria-label="Degustarte BH — início"><img src="/assets/img/logo.webp" width="55" height="55" alt=""><span>Degustarte<small>CESTAS, BOX E PRESENTES</small></span></a><button class="menu-btn" type="button" aria-controls="menu" aria-expanded="false">Menu ☰</button><nav id="menu" aria-label="Principal">
+
+    <a href="/">Início</a>
+
+    <a href="/catalogo">Catálogo</a>
+
+    <details class="nav-dropdown">
+
+        <summary>Categorias</summary>
+
+        <div class="nav-dropdown-content">
+
+            <?php foreach(CATS as $slug => $label): ?>
+
+                <a href="/<?=e($slug)?>">
+                    <?=e($label)?>
+                </a>
+
+            <?php endforeach; ?>
+
+        </div>
+
+    </details>
+
+    <a href="/sobre-nos">Sobre nós</a>
+
+    <a href="/pagamentos-e-entregas">Entregas</a>
+
+    <a href="/contato">Contato</a>
+
+</nav><a class="button small nav-cta" href="<?=e(wa())?>" target="_blank" rel="noopener">Encomendar ↗</a></div></header>
 <main id="main">
 <?php if($home):?>
 <section class="hero wrap"><div class="hero-copy"><div class="eyebrow line">ATELIÊ DE PRESENTES · BH</div><h1>Presentes que<br>fazem o coração<br><em>sorrir.</em></h1><p>Cestas e boxes autorais, preparados com delicadeza para transformar pequenos gestos em grandes memórias.</p><div class="actions"><a class="button" href="/catalogo">Explore o catálogo ↗</a><a class="text-link" href="<?=e(wa())?>">Fale com nosso ateliê</a></div><div class="hero-foot">AFETO EM CADA DETALHE <span>✦</span> EDIÇÃO 2027</div></div><div class="hero-visual"><img fetchpriority="high" src="/assets/img/brunch02.jpeg" alt="Bandeja de café com pães artesanais, frutas e laço dourado" width="850" height="1050"><div class="hero-stamp">Feito<br><i>para</i><br>encantar</div></div></section>
