@@ -57,7 +57,7 @@ $org=['@context'=>'https://schema.org','@type'=>'LocalBusiness','@id'=>$base.'/#
 <!-- <section class="story"><div class="wrap story-grid"><img loading="lazy" src="/assets/img/cesta-cafe-com-flor-1.webp" width="600" height="600" alt="Cesta de café com arranjo de flores"><div><div class="eyebrow">NOSSO ATELIÊ</div><h2>O presente é mais do que a cesta.</h2><p>É uma maneira de estar perto, agradecer, celebrar e demonstrar carinho. A Degustarte cria presentes autorais, bem ornamentados e com produtos selecionados.</p><a class="button outline" href="/sobre-nos">Conheça a Degustarte</a></div></div></section> -->
 <section class="wrap section social social-v2" id="avaliacoes">
 
-    <div class="eyebrow"><h2>QUEM RECEBE, SENTE</h2></div>
+    <div class="eyebrow"><h2>QUEM RECEBE, SENTE!</h2></div>
 
     <p>Conheça as experiências de quem já presenteou
        com a Degustarte.</p>
