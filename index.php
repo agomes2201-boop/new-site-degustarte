@@ -128,12 +128,7 @@ $org=['@context'=>'https://schema.org','@type'=>'LocalBusiness','@id'=>$base.'/#
 
 <section class="wrap section prose narrow">
 
-    <h2>Fale com nosso ateliê</h2>
-
-    <p>
-        Entre em contato para realizar encomendas, consultar 
-        disponibilidade, esclarecer dúvidas.
-    </p>
+    <h2>Fale conosco pelo WhatsApp</h2>
 
     <h3>WhatsApp</h3>
 
