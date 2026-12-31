@@ -61,7 +61,61 @@ $org=['@context'=>'https://schema.org','@type'=>'LocalBusiness','@id'=>$base.'/#
 <?php elseif($p):$gallery=gallery($p);?>
 <section class="wrap detail section"><nav class="breadcrumb" aria-label="Localização"><a href="/">Início</a> / <a href="/<?=e($p['category'])?>"><?=e(CATS[$p['category']])?></a> / <?=e($p['name'])?></nav><div class="detail-grid"><div><img id="main-photo" class="detail-photo" fetchpriority="high" src="<?=e(img($p))?>" alt="<?=e($p['name'])?>" width="800" height="800"><?php if(count($gallery)>1):?><div class="thumbs"><?php foreach($gallery as $i=>$g):?><button type="button" class="thumb" data-photo="/<?=e($g)?>" aria-label="Ver foto <?=$i+1?>" aria-pressed="<?=$i===0?'true':'false'?>"><img loading="lazy" src="/<?=e($g)?>" alt="Foto <?=$i+1?> de <?=e($p['name'])?>" width="90" height="90"></button><?php endforeach;?></div><?php endif;?></div><div><div class="eyebrow"><?=e(CATS[$p['category']])?></div><h1><?=e($p['name'])?></h1><p class="price detail-price"><?=$p['price_from']?'A partir de ':''?><?=money($p['price'])?></p><p class="muted">Taxa de entrega calculada conforme a região.</p><?php if($p['notes']):?><p class="note"><?=e($p['notes'])?></p><?php endif;?><a class="button" href="<?=e(wa('Olá! Gostaria de encomendar: '.$p['name'].' ('.$base.$path.'). Podemos verificar disponibilidade e entrega?'))?>" target="_blank" rel="noopener">Encomendar pelo WhatsApp ↗</a><h2 class="subhead">O que vem no presente</h2><ul class="contents"><?php foreach(lines($p['description']) as $l):?><li><?=e($l)?></li><?php endforeach;?></ul><?php if($p['options']):?><h2 class="subhead">Opções e adicionais</h2><ul class="contents"><?php foreach(lines($p['options']) as $l):?><li><?=e($l)?></li><?php endforeach;?></ul><?php endif;?><p class="muted">Fotos do catálogo; confirme disponibilidade, composição e personalização com o ateliê. Bebidas alcoólicas somente para maiores de 18 anos.</p><a class="text-link" href="/adicionais">Ver todos os adicionais ↗</a></div></div></section><section class="wrap section"><div class="section-head"><h2>Você também pode gostar</h2></div><div class="product-grid"><?php foreach(array_slice(array_values(array_filter($all,fn($x)=>$x['category']===$p['category']&&$x['id']!=$p['id'])),0,3) as $x)card($x);?></div></section>
 <?php elseif($path==='/adicionais'):?><section class="wrap page-intro"><div class="eyebrow">PERSONALIZE SEU PRESENTE</div><h1>ITENS ADICIONAIS</h1><p>Consulte o ateliê para incluir itens na sua cesta.</p></section><section class="wrap section narrow"><div class="extra-list"><?php foreach(extras() as $x):?><div><span><?=e($x['name'])?></span><strong><?=money($x['price'])?></strong></div><?php endforeach;?></div><p>Itens sujeitos à disponibilidade. Bebidas alcoólicas somente para maiores de 18 anos.</p><a class="button" href="<?=e(wa('Olá! Gostaria de personalizar uma cesta com adicionais.'))?>">Consultar disponibilidade</a></section>
-<?php elseif($path==='/pagamentos-e-entregas'):?><section class="wrap page-intro"><div class="eyebrow">INFORMAÇÕES IMPORTANTES</div><h1>Pagamentos e entregas</h1></section><section class="wrap section prose narrow"><h2>Formas de pagamento</h2><p>Pix, transferência bancária e link de pagamento no crédito (acréscimo de 6% no valor total). Seu pedido só é confirmado após pagamento integral e envio do comprovante.</p><h2>Entregas em Belo Horizonte e região</h2><p>A taxa é calculada de acordo com a região. Não trabalhamos com horários agendados, apenas turnos de rotas:</p><p><strong>Manhã:</strong> 7h30 às 10h30<br><strong>Tarde:</strong> 13h às 18h</p><p>Envios com horários agendados são feitos por aplicativo de entregas solicitado exclusivamente pelo cliente. Retirada no ateliê mediante agendamento prévio. Encomende com antecedência e consulte os prazos pelo WhatsApp.</p><a class="button" href="<?=e(wa())?>">Consultar entrega ↗</a></section>
+<?php elseif($path==='/pagamentos-e-entregas'):?>
+
+<section class="wrap page-intro">
+    <div class="eyebrow">INFORMAÇÕES IMPORTANTES</div>
+    <h1>Pagamentos e entregas</h1>
+</section>
+
+<section class="wrap section">
+
+    <div class="payment-delivery-grid">
+
+        <!-- PAGAMENTO -->
+        <div class="payment-column">
+
+            <h2>PAGAMENTO</h2>
+
+            <h3>
+                PIX – Pagamento integral no ato do pedido.
+            </h3>
+
+            <p>
+                SEU PEDIDO SÓ É CONFIRMADO APÓS O PAGAMENTO
+                INTEGRAL E ENVIO DO COMPROVANTE.
+            </p>
+
+        </div>
+
+        <!-- ENTREGAS -->
+        <div class="delivery-column">
+
+            <h2>ENTREGAS</h2>
+
+            <ul>
+                <li>
+                    A taxa de entrega é calculada de acordo 
+                    com a região (VERIFIQUE).
+                </li>
+
+                <li>
+                    Retirada em nosso ateliê, no bairro 
+                    São João Batista/BH, previamente agendada.
+                </li>
+
+                <li>
+                    Despachamos via aplicativo de entregas
+                    (solicitado pelo cliente).
+                </li>
+            </ul>
+
+        </div>
+
+    </div>
+
+</section>
+
 <?php elseif($path==='/sobre-nos'):?>
 
 <section class="wrap page-intro">

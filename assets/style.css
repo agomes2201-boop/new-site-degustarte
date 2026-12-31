@@ -6,3 +6,91 @@
     max-height: none;
     object-fit: contain;
 }
+/* PAGAMENTOS E ENTREGAS */
+
+.payment-delivery-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: clamp(30px, 7vw, 100px);
+    align-items: start;
+    padding: 30px 0;
+    color: #682A35;
+}
+
+.payment-column,
+.delivery-column {
+    padding: 0 20px;
+}
+
+.payment-column {
+    text-align: center;
+}
+
+.payment-column h2,
+.delivery-column h2 {
+    font-family: inherit;
+    font-size: 24px;
+    font-weight: 600;
+    text-align: center;
+    letter-spacing: 1px;
+    margin: 0 0 24px;
+}
+
+.payment-column h3 {
+    font-family: inherit;
+    font-size: 24px;
+    font-weight: 700;
+    line-height: 1.4;
+    margin: 0 0 32px;
+}
+
+.payment-column p {
+    font-size: 17px;
+    line-height: 1.8;
+}
+
+.delivery-column ul {
+    padding-left: 22px;
+    margin: 0;
+    text-align: left;
+}
+
+.delivery-column li {
+    font-size: 17px;
+    line-height: 1.8;
+    margin-bottom: 26px;
+}
+
+.delivery-column li:last-child {
+    margin-bottom: 0;
+}
+
+/* RESPONSIVIDADE */
+
+@media (max-width: 768px) {
+
+    .payment-delivery-grid {
+        grid-template-columns: 1fr;
+        gap: 40px;
+        padding: 10px 0;
+    }
+
+    .payment-column,
+    .delivery-column {
+        padding: 0 10px;
+    }
+
+    .payment-column h3 {
+        font-size: 20px;
+    }
+
+    .payment-column p,
+    .delivery-column li {
+        font-size: 16px;
+    }
+
+    .delivery-column {
+        border-top: 1px solid #DBCBB4;
+        padding-top: 30px;
+    }
+}
