@@ -132,8 +132,7 @@ $org=['@context'=>'https://schema.org','@type'=>'LocalBusiness','@id'=>$base.'/#
 
     <p>
         Entre em contato para realizar encomendas, consultar 
-        disponibilidade, esclarecer dúvidas ou personalizar 
-        seu presente.
+        disponibilidade, esclarecer dúvidas.
     </p>
 
     <h3>WhatsApp</h3>
@@ -147,20 +146,6 @@ $org=['@context'=>'https://schema.org','@type'=>'LocalBusiness','@id'=>$base.'/#
         Iniciar conversa ↗
     </a>
 
-    <h3>Instagram</h3>
-
-    <p>
-        Acompanhe nossas criações, novidades e inspirações 
-        para presentear.
-    </p>
-
-    <a class="button outline"
-       href="https://www.instagram.com/degustartebh/"
-       target="_blank"
-       rel="noopener noreferrer">
-        @degustartebh ↗
-    </a>
-
     <h3>Nosso ateliê</h3>
 
     <p>
@@ -172,14 +157,6 @@ $org=['@context'=>'https://schema.org','@type'=>'LocalBusiness','@id'=>$base.'/#
     <p>
         Retirada de encomendas mediante agendamento prévio.
     </p>
-
-    <h3>Região de atendimento</h3>
-
-    <p>
-        Belo Horizonte e região metropolitana. Consulte 
-        a disponibilidade e os valores de entrega pelo WhatsApp.
-    </p>
-
     <a class="button outline"
        href="/pagamentos-e-entregas">
         Informações sobre pagamentos e entregas ↗
