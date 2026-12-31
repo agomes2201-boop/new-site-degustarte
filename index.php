@@ -62,7 +62,130 @@ $org=['@context'=>'https://schema.org','@type'=>'LocalBusiness','@id'=>$base.'/#
 <section class="wrap detail section"><nav class="breadcrumb" aria-label="Localização"><a href="/">Início</a> / <a href="/<?=e($p['category'])?>"><?=e(CATS[$p['category']])?></a> / <?=e($p['name'])?></nav><div class="detail-grid"><div><img id="main-photo" class="detail-photo" fetchpriority="high" src="<?=e(img($p))?>" alt="<?=e($p['name'])?>" width="800" height="800"><?php if(count($gallery)>1):?><div class="thumbs"><?php foreach($gallery as $i=>$g):?><button type="button" class="thumb" data-photo="/<?=e($g)?>" aria-label="Ver foto <?=$i+1?>" aria-pressed="<?=$i===0?'true':'false'?>"><img loading="lazy" src="/<?=e($g)?>" alt="Foto <?=$i+1?> de <?=e($p['name'])?>" width="90" height="90"></button><?php endforeach;?></div><?php endif;?></div><div><div class="eyebrow"><?=e(CATS[$p['category']])?></div><h1><?=e($p['name'])?></h1><p class="price detail-price"><?=$p['price_from']?'A partir de ':''?><?=money($p['price'])?></p><p class="muted">Taxa de entrega calculada conforme a região.</p><?php if($p['notes']):?><p class="note"><?=e($p['notes'])?></p><?php endif;?><a class="button" href="<?=e(wa('Olá! Gostaria de encomendar: '.$p['name'].' ('.$base.$path.'). Podemos verificar disponibilidade e entrega?'))?>" target="_blank" rel="noopener">Encomendar pelo WhatsApp ↗</a><h2 class="subhead">O que vem no presente</h2><ul class="contents"><?php foreach(lines($p['description']) as $l):?><li><?=e($l)?></li><?php endforeach;?></ul><?php if($p['options']):?><h2 class="subhead">Opções e adicionais</h2><ul class="contents"><?php foreach(lines($p['options']) as $l):?><li><?=e($l)?></li><?php endforeach;?></ul><?php endif;?><p class="muted">Fotos do catálogo; confirme disponibilidade, composição e personalização com o ateliê. Bebidas alcoólicas somente para maiores de 18 anos.</p><a class="text-link" href="/adicionais">Ver todos os adicionais ↗</a></div></div></section><section class="wrap section"><div class="section-head"><h2>Você também pode gostar</h2></div><div class="product-grid"><?php foreach(array_slice(array_values(array_filter($all,fn($x)=>$x['category']===$p['category']&&$x['id']!=$p['id'])),0,3) as $x)card($x);?></div></section>
 <?php elseif($path==='/adicionais'):?><section class="wrap page-intro"><div class="eyebrow">PERSONALIZE SEU PRESENTE</div><h1>ITENS ADICIONAIS</h1><p>Consulte o ateliê para incluir itens na sua cesta.</p></section><section class="wrap section narrow"><div class="extra-list"><?php foreach(extras() as $x):?><div><span><?=e($x['name'])?></span><strong><?=money($x['price'])?></strong></div><?php endforeach;?></div><p>Itens sujeitos à disponibilidade. Bebidas alcoólicas somente para maiores de 18 anos.</p><a class="button" href="<?=e(wa('Olá! Gostaria de personalizar uma cesta com adicionais.'))?>">Consultar disponibilidade</a></section>
 <?php elseif($path==='/pagamentos-e-entregas'):?><section class="wrap page-intro"><div class="eyebrow">INFORMAÇÕES IMPORTANTES</div><h1>Pagamentos e entregas</h1></section><section class="wrap section prose narrow"><h2>Formas de pagamento</h2><p>Pix, transferência bancária e link de pagamento no crédito (acréscimo de 6% no valor total). Seu pedido só é confirmado após pagamento integral e envio do comprovante.</p><h2>Entregas em Belo Horizonte e região</h2><p>A taxa é calculada de acordo com a região. Não trabalhamos com horários agendados, apenas turnos de rotas:</p><p><strong>Manhã:</strong> 7h30 às 10h30<br><strong>Tarde:</strong> 13h às 18h</p><p>Envios com horários agendados são feitos por aplicativo de entregas solicitado exclusivamente pelo cliente. Retirada no ateliê mediante agendamento prévio. Encomende com antecedência e consulte os prazos pelo WhatsApp.</p><a class="button" href="<?=e(wa())?>">Consultar entrega ↗</a></section>
-<?php elseif($path==='/sobre-nos'||$path==='/contato'):?><section class="wrap page-intro"><div class="eyebrow">DEGUSTARTE BH</div><h1><?=e($title)?></h1></section><section class="wrap section story-grid"><img src="/assets/img/cesta-cafe-com-flor-1.webp" width="600" height="600" alt="Cesta Degustarte com flores"><div class="prose"><h2>Presentear é uma forma de carinho.</h2><p>Nosso ateliê é especializado na elaboração e montagem de cestas e boxes personalizados para diferentes ocasiões. Nossa proposta é entregar presentes autorais, com delicadeza e produtos de qualidade.</p><h3>Nosso ateliê</h3><p>Rua Clarice Lispector, 81 — São João Batista, Belo Horizonte/MG. Retirada com agendamento prévio.</p><p>WhatsApp: (31) 99332-1520<br>Instagram: <a href="https://www.instagram.com/degustartebh/">@degustartebh</a></p><a class="button" href="<?=e(wa())?>">Fale com a gente ↗</a></div></section>
+<?php elseif($path==='/sobre-nos'):?>
+
+<section class="wrap page-intro">
+    <div class="eyebrow">CONHEÇA NOSSA HISTÓRIA</div>
+    <h1>Sobre nós</h1>
+    <p>Transformamos carinho em presentes especiais.</p>
+</section>
+
+<section class="wrap section story-grid">
+
+    <img src="/assets/img/cesta-cafe-com-flor-1.webp"
+         width="600"
+         height="600"
+         alt="Cesta artesanal Degustarte BH com flores">
+
+    <div class="prose">
+
+        <h2>Presentear é uma forma de carinho.</h2>
+
+        <p>
+            A Degustarte nasceu com a proposta de transformar 
+            sentimentos em presentes e tornar momentos especiais 
+            ainda mais significativos.
+        </p>
+
+        <p>
+            Nosso ateliê é especializado na elaboração de cestas, 
+            boxes e presentes personalizados, cuidadosamente 
+            preparados para diferentes ocasiões.
+        </p>
+
+        <h3>Nosso propósito</h3>
+
+        <p>
+            Mais do que reunir produtos em uma cesta, queremos 
+            proporcionar experiências. Cada composição é pensada 
+            com cuidado, desde a seleção dos produtos até os 
+            detalhes da apresentação.
+        </p>
+
+        <h3>Nossa essência</h3>
+
+        <p>
+            Presentes autorais, ingredientes selecionados, 
+            delicadeza e atenção aos detalhes fazem parte 
+            da identidade da Degustarte.
+        </p>
+
+        <a class="button" href="/catalogo">
+            Conheça nossas criações ↗
+        </a>
+
+    </div>
+
+</section>
+
+<?php elseif($path==='/contato'):?>
+
+<section class="wrap page-intro">
+    <div class="eyebrow">ESTAMOS AQUI PARA VOCÊ</div>
+    <h1>Contato</h1>
+    <p>Vamos preparar algo especial juntos?</p>
+</section>
+
+<section class="wrap section prose narrow">
+
+    <h2>Fale com nosso ateliê</h2>
+
+    <p>
+        Entre em contato para realizar encomendas, consultar 
+        disponibilidade, esclarecer dúvidas ou personalizar 
+        seu presente.
+    </p>
+
+    <h3>WhatsApp</h3>
+
+    <p>(31) 99332-1520</p>
+
+    <a class="button"
+       href="<?=e(wa())?>"
+       target="_blank"
+       rel="noopener noreferrer">
+        Iniciar conversa ↗
+    </a>
+
+    <h3>Instagram</h3>
+
+    <p>
+        Acompanhe nossas criações, novidades e inspirações 
+        para presentear.
+    </p>
+
+    <a class="button outline"
+       href="https://www.instagram.com/degustartebh/"
+       target="_blank"
+       rel="noopener noreferrer">
+        @degustartebh ↗
+    </a>
+
+    <h3>Nosso ateliê</h3>
+
+    <p>
+        Rua Clarice Lispector, 81<br>
+        São João Batista<br>
+        Belo Horizonte — MG
+    </p>
+
+    <p>
+        Retirada de encomendas mediante agendamento prévio.
+    </p>
+
+    <h3>Região de atendimento</h3>
+
+    <p>
+        Belo Horizonte e região metropolitana. Consulte 
+        a disponibilidade e os valores de entrega pelo WhatsApp.
+    </p>
+
+    <a class="button outline"
+       href="/pagamentos-e-entregas">
+        Informações sobre pagamentos e entregas ↗
+    </a>
+
+</section>
 <?php elseif($path==='/privacidade'):?><section class="wrap section prose narrow"><h1>Privacidade</h1><p>O catálogo pode ser consultado sem cadastro. Ao entrar em contato pelo WhatsApp, você é direcionado a um serviço externo. O administrador utiliza cookies essenciais de sessão para acesso ao painel.</p><p>Os widgets de avaliações e Instagram, quando ativados pelo visitante, podem carregar recursos de terceiros (Elfsight e respectivas plataformas). Consulte as políticas desses serviços. Para questões sobre dados pessoais, fale com a Degustarte pelo WhatsApp.</p></section>
 <?php else:?><section class="wrap section"><h1>Página não encontrada</h1><a class="button" href="/catalogo">Voltar ao catálogo</a></section><?php endif;?>
 </main><footer><div class="wrap footer-grid"><div><a class="brand" href="/"><img src="/assets/img/logo.webp" width="55" height="55" alt=""><span>Degustarte<small>CESTAS, BOX E PRESENTES</small></span></a><p>Levando amor e sorrisos através dos nossos presentes.</p></div><div><h3>Explore</h3><a href="/catalogo">Catálogo</a><a href="/adicionais">Adicionais</a><a href="/pagamentos-e-entregas">Pagamentos e entregas</a><a href="/sobre-nos">Sobre nós</a></div><div><h3>Converse com a gente</h3><a href="<?=e(wa())?>">(31) 99332-1520</a><a href="https://www.instagram.com/degustartebh/">@degustartebh</a><p>Belo Horizonte · MG</p></div></div><div class="wrap footer-end"><span>© <?=date('Y')?> Degustarte BH</span><a href="/privacidade">Privacidade</a></div></footer><a class="whatsapp" href="<?=e(wa())?>" target="_blank" rel="noopener" aria-label="Converse pelo WhatsApp"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M20 11.5a8 8 0 0 1-12 7l-4 1 1-4a8 8 0 1 1 15-4Z"/><path d="M9 8c-2 2 2 6 4 7s3-1 2-2l-2-1-1 1-2-2 1-1-1-2Z"/></svg><span>WhatsApp</span></a>
