@@ -79,9 +79,9 @@ $org=['@context'=>'https://schema.org','@type'=>'LocalBusiness','@id'=>$base.'/#
 
 </section>
 <section class="wrap section social social-v2" id="instagram">
-<div class="eyebrow">ACOMPANHE NOSSO DIA A DIA</div><h2>Um pouco mais de afeto no seu feed.</h2><p><a class="text-link" href="https://www.instagram.com/degustartebh/" target="_blank" rel="noopener">@degustartebh ↗</a></p>
+<div class="eyebrow">ACOMPANHE NOSSO DIA A DIA</div><p><a class="text-link" href="https://www.instagram.com/degustartebh/" target="_blank" rel="noopener">@degustartebh ↗</a></p>
 <?php if(!empty($set['instagram_id'])):?>
-<div class="social-widget" data-social-widget><div class="widget-placeholder" data-widget-placeholder><p>Veja as publicações recentes do nosso Instagram.</p><button type="button" class="button small" data-load-widgets>Exibir feed do Instagram</button><p class="muted" data-widget-status role="status">Ao ativar, serão carregadas as integrações externas configuradas (Google e/ou Instagram) pela Elfsight.</p></div><div class="elfsight-app-<?=e($set['instagram_id'])?>" data-elfsight-app-lazy></div></div>
+<!-- <div class="social-widget" data-social-widget><div class="widget-placeholder" data-widget-placeholder><p>Veja as publicações recentes do nosso Instagram.</p><button type="button" class="button small" data-load-widgets>Exibir feed do Instagram</button><p class="muted" data-widget-status role="status">Ao ativar, serão carregadas as integrações externas configuradas (Google e/ou Instagram) pela Elfsight.</p></div><div class="elfsight-app-<?=e($set['instagram_id'])?>" data-elfsight-app-lazy></div></div> -->
 <?php else:?><div class="insta-grid"><?php foreach(array_slice($all,1,4) as $x):?><a href="https://www.instagram.com/degustartebh/" target="_blank" rel="noopener"><img loading="lazy" src="<?=e(img($x))?>" alt="<?=e($x['name'])?>"></a><?php endforeach;?></div><p class="muted">Seleção de fotos do catálogo.</p><?php endif;?>
 <a class="button outline" href="https://www.instagram.com/degustartebh/" target="_blank" rel="noopener">Seguir no Instagram ↗</a></section>
 <?php elseif($catalog):?>
