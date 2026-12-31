@@ -74,7 +74,7 @@ $org=['@context'=>'https://schema.org','@type'=>'LocalBusiness','@id'=>$base.'/#
 
     <img src="/assets/img/chefa.png"
          width="600"
-         height="600"
+         height="1000"
          alt="Cesta artesanal Degustarte BH com flores">
 
     <div class="prose">
