@@ -94,8 +94,7 @@ $org=['@context'=>'https://schema.org','@type'=>'LocalBusiness','@id'=>$base.'/#
 <?php elseif($path==='/pagamentos-e-entregas'):?>
 
 <section class="wrap page-intro">
-    <div class="eyebrow">INFORMAÇÕES IMPORTANTES</div>
-    <h1>Pagamentos e entregas</h1>
+    <div class="eyebrow"><h1>INFORMAÇÕES IMPORTANTES</h1></div>
 </section>
 
 <section class="wrap section">
