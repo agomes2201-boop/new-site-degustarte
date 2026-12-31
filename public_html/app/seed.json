@@ -1,0 +1,677 @@
+{
+  "products": [
+    {
+      "id": 1,
+      "name": "Mimo Café Individual com Balão",
+      "slug": "mimo-cafe-individual-com-balao",
+      "category": "cafe-da-manha",
+      "price": 165,
+      "price_from": 0,
+      "description": "Balão metalizado sem escrita (verifique)\nCroissant amanteigado (1)\nPão de queijo (2)\nTorradas multigrão (2)\nMini bolinho Bauducco (1)\nSuco integral 180 ml (1)\nCappuccino sachê (1)\nIogurte tipo grego (1)\nGeleia de fruta 15 g (1)\nFruta da estação (1)\nSalaminho italiano\nCartão para recado\nCaixa preta papel duro 20x16 cm\nFinalizada com saco celofane",
+      "notes": "Cor e formato do balão conforme disponibilidade do dia.",
+      "options": "",
+      "images": [
+        "assets/img/mimo-cafe-individual-com-balao-1.webp",
+        "assets/img/mimo-cafe-individual-com-balao-2.webp",
+        "assets/img/mimo-cafe-individual-com-balao-3.webp",
+        "assets/img/mimo-cafe-individual-com-balao-4.webp"
+      ],
+      "active": 1,
+      "featured": 0,
+      "sort_order": 1,
+      "source_page": 4
+    },
+    {
+      "id": 2,
+      "name": "Cesta Café com Flor",
+      "slug": "cesta-cafe-com-flor",
+      "category": "cafe-da-manha",
+      "price": 198,
+      "price_from": 1,
+      "description": "Vaso de flor tipo kalachoe\nDelicioso bolo caseiro\nBiscoitinho açucarado\nCroissant amanteigado\nPão de queijo\nTorradinhas\nWaffle\nSuco integral 180 ml\nCappuccino sachê\nIogurte\nGeleia de fruta 15 g\nFruta da estação (1)\nCartão para recado\nBandeja MDF 30x20 cm\nFinalizada com saco celofane",
+      "notes": "Cor da flor conforme disponibilidade do dia.",
+      "options": "Montagem com Nutella 140 g — R$ 215,00",
+      "images": [
+        "assets/img/cesta-cafe-com-flor-1.webp",
+        "assets/img/cesta-cafe-com-flor-2.webp",
+        "assets/img/cesta-cafe-com-flor-3.webp"
+      ],
+      "active": 1,
+      "featured": 1,
+      "sort_order": 2,
+      "source_page": 5
+    },
+    {
+      "id": 3,
+      "name": "Bandeja Café Encanto (P)",
+      "slug": "bandeja-cafe-encanto-p",
+      "category": "cafe-da-manha",
+      "price": 248,
+      "price_from": 0,
+      "description": "Suco de uva tinto 300 ml (1)\nNutella 140 g (1)\nCappuccino (1)\nCroissant (2)\nPães de queijo (4)\nPãozinho brioche (2)\nTorradinhas finas\nMini bolinho (1)\nBiscoito folhado (4)\nStroopwafel (1)\nUvas selecionadas\nGeleia de frutas sachê 15 g (1)\nIogurte grego (1)\nPão de mel coração (1)\nFlor de salame italiano\nCartão para recado\nBandeja redonda 25 cm\nFinalizada com saco celofane",
+      "notes": "Ideal para 1 pessoa.",
+      "options": "",
+      "images": [
+        "assets/img/bandeja-cafe-encanto-p-1.webp"
+      ],
+      "active": 1,
+      "featured": 1,
+      "sort_order": 3,
+      "source_page": 6
+    },
+    {
+      "id": 4,
+      "name": "Bandeja Café Especial (M)",
+      "slug": "bandeja-cafe-especial-m",
+      "category": "cafe-da-manha",
+      "price": 269,
+      "price_from": 0,
+      "description": "Suco integral 180 ml (2)\nIogurte tipo grego (1)\nDrip Coffee (2)\nSanduíches de presunto e queijo (4)\nCroissant (2)\nMini bolinho chocolate (1)\nPães de queijo (6)\nNutella 140 g (1)\nWaffle (2)\nBiscoitos açucarados (4)\nPão de mel (2)\nGeleia de fruta sachê 15 g (2)\nTorradas multigrão (6)\nFlor de salame tipo italiano\nFruta da estação (1 tipo)\nCartão para recado\nBandeja MDF 32x28 cm\nFinalizada com saco celofane",
+      "notes": "Ideal para até 2 pessoas.",
+      "options": "",
+      "images": [
+        "assets/img/bandeja-cafe-especial-m-1.webp"
+      ],
+      "active": 1,
+      "featured": 0,
+      "sort_order": 4,
+      "source_page": 7
+    },
+    {
+      "id": 5,
+      "name": "Bandeja Café Compartilhar (G)",
+      "slug": "bandeja-cafe-compartilhar-g",
+      "category": "cafe-da-manha",
+      "price": 357,
+      "price_from": 0,
+      "description": "Suco de uva tinto 300 ml (2)\nDrip coffee (2)\nCappuccino (2)\nCroissant amanteigado (4)\nPães de queijo (6)\nPão de sal baguete (1)\nStroopwafel (2)\nWaffles (2)\nQueijo tipo brie fracionado\nFlor de salame tipo italiano\nIogurte tipo grego (1)\nGeleia de frutas sachê 15 g (3)\nBiscoitos folhados (6)\nFrutas da estação (2 tipos)\nNutella 140 g (1)\nMacaron (2)\nCartão para recado\nBandeja MDF retangular 30x20 cm\nFinalizada com saco celofane",
+      "notes": "Serve de 3 até 4 pessoas.",
+      "options": "",
+      "images": [
+        "assets/img/bandeja-cafe-compartilhar-g-1.webp"
+      ],
+      "active": 1,
+      "featured": 1,
+      "sort_order": 5,
+      "source_page": 8
+    },
+    {
+      "id": 6,
+      "name": "Cesta Café Mineira",
+      "slug": "cesta-cafe-mineira",
+      "category": "cafe-da-manha",
+      "price": 225,
+      "price_from": 1,
+      "description": "Deliciosa broa de fubá\nDrip coffee (café para coar sachê)\nSuco de uva integral 300 ml\nPão de queijo porcão (4)\nQueijo Minas frescal\nGoiabada cascão\nSalaminho italiano\nBiscoitinho de polvilho ou nozes 80 g\nCartão para recado\nBandeja MDF 30x20 cm\nFinalizada com saco celofane",
+      "notes": "",
+      "options": "Canequinha esmaltada (adicional) — R$ 20,00\nMontagem com café gourmet 250 g — R$ 245,00",
+      "images": [
+        "assets/img/cesta-cafe-mineira-1.webp",
+        "assets/img/cesta-cafe-mineira-2.webp",
+        "assets/img/cesta-cafe-mineira-3.webp"
+      ],
+      "active": 1,
+      "featured": 0,
+      "sort_order": 6,
+      "source_page": 9
+    },
+    {
+      "id": 7,
+      "name": "Cesta Café Maternidade",
+      "slug": "cesta-cafe-maternidade",
+      "category": "cafe-da-manha",
+      "price": 249,
+      "price_from": 0,
+      "description": "Delicioso bolo caseiro\nCroissant amanteigado\nPão de queijo\nBiscoito açucarado\nTorradinhas multigrãos\nSuco integral 180 ml\nIogurte\nCappuccino sachê\nGeleia de frutas sachê 15 g\nFruta da estação\nBalão metalizado sem escrita\nVaral de 3 fotos para personalizar\nCartão para recado\nBandeja MDF 30x20 cm\nFinalizada com saco celofane",
+      "notes": "Formato do balão conforme disponibilidade do dia.",
+      "options": "",
+      "images": [
+        "assets/img/cesta-cafe-maternidade-1.webp",
+        "assets/img/cesta-cafe-maternidade-2.webp",
+        "assets/img/cesta-cafe-maternidade-3.webp",
+        "assets/img/cesta-cafe-maternidade-4.webp",
+        "assets/img/cesta-cafe-maternidade-5.webp"
+      ],
+      "active": 1,
+      "featured": 0,
+      "sort_order": 7,
+      "source_page": 10
+    },
+    {
+      "id": 8,
+      "name": "Cesta Café Kids",
+      "slug": "cesta-cafe-kids",
+      "category": "cafe-da-manha",
+      "price": 219,
+      "price_from": 0,
+      "description": "Biscoito recheado Passatempo (1)\nChips assado Fandangos (1)\nPão de queijo (4)\nSuco Tial (1)\nToddynho (1)\nIogurte (1)\nChocolates (2)\nMini sanduíches presunto e queijo (3)\nBala tipo Fini (1)\nMini bolinho (1)\nBalão metalizado sem escrita (verifique)\nCartão para recado\nBox MDF 30x20 cm\nFinalizada com saco celofane",
+      "notes": "Cor e formato do balão conforme disponibilidade do dia.",
+      "options": "",
+      "images": [
+        "assets/img/cesta-cafe-kids-1.webp",
+        "assets/img/cesta-cafe-kids-2.webp",
+        "assets/img/cesta-cafe-kids-3.webp"
+      ],
+      "active": 1,
+      "featured": 0,
+      "sort_order": 8,
+      "source_page": 11
+    },
+    {
+      "id": 9,
+      "name": "Cesta Café com Orquídea",
+      "slug": "cesta-cafe-com-orquidea",
+      "category": "cafe-da-manha",
+      "price": 365,
+      "price_from": 0,
+      "description": "Vaso de orquídea\nDelicioso bolinho caseiro\nPães de queijo\nPãozinho de fermentação natural\nMini tábua de salaminho italiano\nCroissant amanteigado\nWaffle\nBiscoitos açucarados\nTorradinhas multigrãos\nGeleia de fruta sachê 15 g\nSuco integral 180 ml (2)\nIogurte\nDrip coffee\nFrutas da estação (2 tipos)\nFoto tipo polaroid (1)\nCartão para recado\nBandeja MDF 32x28 cm\nFinalizada com saco celofane",
+      "notes": "Cor da flor conforme disponibilidade do dia.",
+      "options": "",
+      "images": [
+        "assets/img/cesta-cafe-com-orquidea-1.webp",
+        "assets/img/cesta-cafe-com-orquidea-2.webp",
+        "assets/img/cesta-cafe-com-orquidea-3.webp",
+        "assets/img/cesta-cafe-com-orquidea-4.webp"
+      ],
+      "active": 1,
+      "featured": 0,
+      "sort_order": 9,
+      "source_page": 12
+    },
+    {
+      "id": 10,
+      "name": "Bandeja Brunch",
+      "slug": "bandeja-brunch",
+      "category": "cafe-da-manha",
+      "price": 457,
+      "price_from": 0,
+      "description": "Croissant amanteigado G (1)\nPães de queijo (6)\nTorradas finíssimas\nPão brioche (2)\nCookies chocolate (2)\nMini bolo chocolate (1)\nStroopwafel (2)\nIogurte grego (1)\nSuco integral 300 ml (1)\nCappuccino (1)\nNozes e frutas secas\nGeleia de fruta sachê 15 g (2)\nQueijo tipo brie fracionado\nPresunto de Parma\nSalaminho italiano\nMuçarela\nPeito de peru\nMacaron\nFrutas frescas (3 tipos)\nCartão para recado\nBandeja MDF 32x28 cm\nFinalizada com saco celofane",
+      "notes": "Ideal para até 2 pessoas.",
+      "options": "",
+      "images": [
+        "assets/img/bandeja-brunch-1.webp"
+      ],
+      "active": 1,
+      "featured": 0,
+      "sort_order": 10,
+      "source_page": 13
+    },
+    {
+      "id": 11,
+      "name": "Cesta Zero Lactose",
+      "slug": "cesta-zero-lactose",
+      "category": "cafe-da-manha",
+      "price": 225,
+      "price_from": 0,
+      "description": "Suco integral 180 ml (1)\nIogurte (1)\nBebida proteica (1)\nBrownie (2)\nTorradas (porção)\nSnack (1 tipo)\nSalame tipo italiano\nGeleia de fruta sachê 15 g (2)\nDrip coffee (2)\nFruta da estação\nCartão para recado\nBandeja MDF 30x20 cm\nFinalizada com saco celofane",
+      "notes": "Confirme ingredientes e restrições alimentares antes da encomenda.",
+      "options": "Vaso de flor kalachoe (adicional) — R$ 45,00",
+      "images": [
+        "assets/img/cesta-zero-lactose-1.webp"
+      ],
+      "active": 1,
+      "featured": 0,
+      "sort_order": 11,
+      "source_page": 14
+    },
+    {
+      "id": 12,
+      "name": "Cesta de Frutas",
+      "slug": "cesta-de-frutas",
+      "category": "cafe-da-manha",
+      "price": 245,
+      "price_from": 0,
+      "description": "Mamão\nManga\nKiwi\nUvas\nGoiaba\nAmeixa\nMaçã\nTangerina\nPera\nCoco com iogurte\nBarrinhas de cereal\nÁgua de coco (2)\nCartão para recado\nBandeja MDF 30x20 cm\nFinalizada com saco celofane",
+      "notes": "",
+      "options": "",
+      "images": [
+        "assets/img/cesta-de-frutas-1.webp"
+      ],
+      "active": 1,
+      "featured": 0,
+      "sort_order": 12,
+      "source_page": 14
+    },
+    {
+      "id": 13,
+      "name": "Cesta Proteica (Fitness)",
+      "slug": "cesta-proteica-fitness",
+      "category": "cafe-da-manha",
+      "price": 287,
+      "price_from": 0,
+      "description": "Pasta de amendoim\nBebidas proteicas (3)\nBrownies zero açúcar (3)\nBarras de whey (2)\nDocinhos proteicos (3)\nCartão para recado\nBandeja MDF 30x20 cm\nFinalizada com saco celofane",
+      "notes": "",
+      "options": "Foto tipo polaroid (adicional) — R$ 8,00 cada\nVaso de flor kalachoe (adicional) — R$ 45,00",
+      "images": [
+        "assets/img/cesta-proteica-fitness-1.webp"
+      ],
+      "active": 1,
+      "featured": 0,
+      "sort_order": 13,
+      "source_page": 15
+    },
+    {
+      "id": 14,
+      "name": "Cesta Café Diet (Zero Açúcar)",
+      "slug": "cesta-cafe-diet-zero-acucar",
+      "category": "cafe-da-manha",
+      "price": 298,
+      "price_from": 0,
+      "description": "Café gourmet 250 g\nBrownie\nGeleia de fruta\nFruta da estação\nChocolate barra\nPães de queijo\nÁgua de coco ou suco integral\nCaneca de porcelana\nQueijo Minas frescal\nDoce de paçoca\nCartão para recado\nBandeja MDF 30x20 cm\nFinalizada com saco celofane",
+      "notes": "Confirme ingredientes e restrições alimentares antes da encomenda.",
+      "options": "",
+      "images": [
+        "assets/img/cesta-cafe-diet-zero-acucar-1.webp"
+      ],
+      "active": 1,
+      "featured": 0,
+      "sort_order": 14,
+      "source_page": 15
+    },
+    {
+      "id": 15,
+      "name": "Cesta Café Diet com Orquídea",
+      "slug": "cesta-cafe-diet-com-orquidea",
+      "category": "cafe-da-manha",
+      "price": 425,
+      "price_from": 0,
+      "description": "Vaso de orquídea\nÁgua de coco ou suco integral\nCafé gourmet 250 g\nCaneca porcelana\nPão de queijo porcão\nBrownie\nMini tábua de salaminho italiano\nQueijo ricota ou Minas frescal\nGeleia de frutas diet\nFruta da estação\nIogurte sem açúcar\nBarra de chocolate sem açúcar\nCartão para recado\nBandeja MDF 32x28 cm\nFinalizada com saco celofane",
+      "notes": "Cor da flor conforme disponibilidade do dia. Confirme ingredientes e restrições alimentares.",
+      "options": "",
+      "images": [
+        "assets/img/cesta-cafe-diet-com-orquidea-1.webp",
+        "assets/img/cesta-cafe-diet-com-orquidea-2.webp",
+        "assets/img/cesta-cafe-diet-com-orquidea-3.webp"
+      ],
+      "active": 1,
+      "featured": 0,
+      "sort_order": 15,
+      "source_page": 16
+    },
+    {
+      "id": 16,
+      "name": "Café Nobre – Família",
+      "slug": "cafe-nobre-familia",
+      "category": "cafe-da-manha",
+      "price": 445,
+      "price_from": 0,
+      "description": "Pão ciabatta recheado\nPães de queijo\nCroissants amanteigados\nWaffles\nDelicioso bolo caseiro\nPão baguete\nTábua de frios\nBiscoitinhos finos\nPatê de frango\nCappuccino (2 sachês)\nSuco integral 180 ml (2)\nIogurte tipo grego (2)\nTorradinhas integrais\nGeleia de fruta\nFruta da estação (1 tipo)\nCartão para recado\nCaixa MDF 32x28 cm\nFinalizada com saco celofane",
+      "notes": "Ideal para até 4 pessoas.",
+      "options": "",
+      "images": [
+        "assets/img/cafe-nobre-familia-1.webp"
+      ],
+      "active": 1,
+      "featured": 0,
+      "sort_order": 16,
+      "source_page": 17
+    },
+    {
+      "id": 17,
+      "name": "Cesta de Chocolate I com Balão",
+      "slug": "cesta-de-chocolate-i-com-balao",
+      "category": "cestas-de-chocolate",
+      "price": 189,
+      "price_from": 0,
+      "description": "Barras de chocolate\nBiscoito recheado\nCaixa de Bis\nBombons sortidos\nBalão metalizado sem escrita (verifique)\nCartão para recado\nCesta MDF 30x20 cm\nFinalizada com saco celofane",
+      "notes": "",
+      "options": "",
+      "images": [
+        "assets/img/cesta-de-chocolate-i-com-balao-1.webp"
+      ],
+      "active": 1,
+      "featured": 0,
+      "sort_order": 17,
+      "source_page": 19
+    },
+    {
+      "id": 18,
+      "name": "Cesta de Chocolate II",
+      "slug": "cesta-de-chocolate-ii",
+      "category": "cestas-de-chocolate",
+      "price": 249,
+      "price_from": 0,
+      "description": "Caixa Ferrero Rocher com 8 unidades\nNutella 140 g\nBarras de chocolate\nCaixa de Bis\nBombons sortidos\nCartão para recado\nCesta MDF 30x20 cm\nFinalizada com saco celofane",
+      "notes": "",
+      "options": "Foto tipo polaroid (adicional) — R$ 8,00 cada",
+      "images": [
+        "assets/img/cesta-de-chocolate-ii-1.webp"
+      ],
+      "active": 1,
+      "featured": 0,
+      "sort_order": 18,
+      "source_page": 19
+    },
+    {
+      "id": 19,
+      "name": "Chocolate com Flores",
+      "slug": "chocolate-com-flores",
+      "category": "cestas-de-chocolate",
+      "price": 265,
+      "price_from": 0,
+      "description": "Vaso de flor tipo kalachoe\nCaixa Ferrero Rocher com 4 unidades\nNutella 140 g\nBarras de chocolate\nBombons sortidos\nCaixa de Bis\nCartão para recado\nCaixa MDF 30x20 cm\nEmbalada com saco celofane",
+      "notes": "",
+      "options": "Foto tipo polaroid (adicional) — R$ 8,00 cada\nBalão metalizado sem escrita (adicional) — R$ 25,00",
+      "images": [
+        "assets/img/chocolate-com-flores-1.webp"
+      ],
+      "active": 1,
+      "featured": 1,
+      "sort_order": 19,
+      "source_page": 20
+    },
+    {
+      "id": 20,
+      "name": "Chocolate com Pelúcia",
+      "slug": "chocolate-com-pelucia",
+      "category": "cestas-de-chocolate",
+      "price": 290,
+      "price_from": 0,
+      "description": "Pelúcia de coração 25 cm (frases)\nCaixa Ferrero Rocher com 8 unidades\nNutella 140 g\nBarras de chocolate\nBombons sortidos\nCaixa de Bis\nCartão para recado\nCaixa MDF 30x20 cm\nEmbalada com saco celofane",
+      "notes": "",
+      "options": "Foto tipo polaroid (adicional) — R$ 8,00 cada\nBalão metalizado sem escrita (adicional) — R$ 25,00",
+      "images": [
+        "assets/img/chocolate-com-pelucia-1.webp"
+      ],
+      "active": 1,
+      "featured": 0,
+      "sort_order": 20,
+      "source_page": 21
+    },
+    {
+      "id": 21,
+      "name": "Box Luxo com Orquídea",
+      "slug": "box-luxo-com-orquidea",
+      "category": "cestas-de-chocolate",
+      "price": 480,
+      "price_from": 0,
+      "description": "Vaso de orquídea\nBarra Lindt (2)\nTrufas Lindt – caixa P (1)\nBarra Cacau Show (2)\nCaixa de trufas Cacau Show\nCartão para recado\nBox redondo 25 cm\nFinalizada com saco celofane",
+      "notes": "",
+      "options": "Chandon Baby (adicional) — R$ 70,00\nFoto tipo polaroid (adicional) — R$ 8,00 cada",
+      "images": [
+        "assets/img/box-luxo-com-orquidea-1.webp"
+      ],
+      "active": 1,
+      "featured": 0,
+      "sort_order": 21,
+      "source_page": 22
+    },
+    {
+      "id": 22,
+      "name": "Mimo Cerveja",
+      "slug": "mimo-cerveja",
+      "category": "cervejas-e-petiscos",
+      "price": 159,
+      "price_from": 0,
+      "description": "Cerveja long neck Heineken/Stella/Corona (4)\nCaixa Ferrero Rocher com 8 unidades (1)\nFoto tipo polaroid (1)\nCartão para recado\nCaixa preta papel duro 20 cm\nFinalizada com saco celofane",
+      "notes": "",
+      "options": "Balão metalizado sem escrita (adicional) — R$ 25,00",
+      "images": [
+        "assets/img/mimo-cerveja-1.webp"
+      ],
+      "active": 1,
+      "featured": 0,
+      "sort_order": 22,
+      "source_page": 24
+    },
+    {
+      "id": 23,
+      "name": "Box Cerveja e Petisco",
+      "slug": "box-cerveja-e-petisco",
+      "category": "cervejas-e-petiscos",
+      "price": 245,
+      "price_from": 0,
+      "description": "Cerveja 600 ml (2)\nCerveja lata (3)\nBatata Pringles\nSalaminho italiano\nTorradinhas\nAzeitonas verdes\nAmendoins japoneses\nCartão para recado\nBox redondo 25 cm\nFinalizada com saco celofane",
+      "notes": "",
+      "options": "",
+      "images": [
+        "assets/img/box-cerveja-e-petisco-1.webp"
+      ],
+      "active": 1,
+      "featured": 0,
+      "sort_order": 23,
+      "source_page": 24
+    },
+    {
+      "id": 24,
+      "name": "Combo Long Neck",
+      "slug": "combo-long-neck",
+      "category": "cervejas-e-petiscos",
+      "price": 310,
+      "price_from": 0,
+      "description": "Cervejas long neck Heineken/Stella/Corona (6)\nPetisqueira (salaminho, queijo e amendoim)\nSnacks (2 tipos)\nCaixa Ferrero Rocher com 8 unidades\nCartão para recado\nCaixa MDF 30x20 cm\nFinalizada com saco celofane",
+      "notes": "",
+      "options": "Foto tipo polaroid (adicional) — R$ 8,00 cada\nMini pelúcia coração (frases, adicional) — R$ 20,00",
+      "images": [
+        "assets/img/combo-long-neck-1.webp",
+        "assets/img/combo-long-neck-2.webp",
+        "assets/img/combo-long-neck-3.webp"
+      ],
+      "active": 1,
+      "featured": 0,
+      "sort_order": 24,
+      "source_page": 25
+    },
+    {
+      "id": 25,
+      "name": "Box Happy Hour",
+      "slug": "box-happy-hour",
+      "category": "cervejas-e-petiscos",
+      "price": 478,
+      "price_from": 0,
+      "description": "Cervejas 600 ml (2)\nLong neck Heineken/Stella (2)\nConserva de legumes\nPalmito\nQueijo Minas frescal\nGoiabada cascão\nCaixa Ferrero Rocher com 8 unidades\nSalaminho italiano\nCopa lombo\nBatata Pringles\nAzeitonas\nAmendoim japonês\nGeleia de pimenta\nCartão para recado\nCaixa MDF 32x28 cm",
+      "notes": "",
+      "options": "",
+      "images": [
+        "assets/img/box-happy-hour-1.webp",
+        "assets/img/box-happy-hour-2.webp",
+        "assets/img/box-happy-hour-3.webp"
+      ],
+      "active": 1,
+      "featured": 0,
+      "sort_order": 25,
+      "source_page": 26
+    },
+    {
+      "id": 26,
+      "name": "Flor Vinho e Petisco",
+      "slug": "flor-vinho-e-petisco",
+      "category": "vinhos-e-petiscos",
+      "price": 225,
+      "price_from": 0,
+      "description": "Vinho tinto ou rosé 750 ml\nArranjo de flor kalachoe\nAmendoim japonês\nSalaminho italiano\nBarra de chocolate\nCartão para recado\nCaixa MDF 30x20 cm\nFinalizada com saco celofane",
+      "notes": "",
+      "options": "",
+      "images": [
+        "assets/img/flor-vinho-e-petisco-1.webp"
+      ],
+      "active": 1,
+      "featured": 0,
+      "sort_order": 26,
+      "source_page": 28
+    },
+    {
+      "id": 27,
+      "name": "Box Gratidão",
+      "slug": "box-gratidao",
+      "category": "vinhos-e-petiscos",
+      "price": 290,
+      "price_from": 0,
+      "description": "Vaso mini orquídea\nVinho tinto ou rosé 750 ml\nFoto tipo polaroid\nFerrero Rocher com 8 unidades\nCartão para recado\nBox redonda 25 cm\nFinalizada com saco celofane",
+      "notes": "",
+      "options": "",
+      "images": [
+        "assets/img/box-gratidao-1.webp"
+      ],
+      "active": 1,
+      "featured": 0,
+      "sort_order": 27,
+      "source_page": 28
+    },
+    {
+      "id": 28,
+      "name": "Bandeja Celebrar",
+      "slug": "bandeja-celebrar",
+      "category": "vinhos-e-petiscos",
+      "price": 249,
+      "price_from": 1,
+      "description": "Queijo brie fracionado\nQueijo gorgonzola\nTorradas temperadas\nBiscoito medalhão de queijo\nSalame italiano\nPeito de peru\nWaffle\nEspetinho caprese\nGeleia de frutas 15 g sachê\nFruta da estação\nAmendoins japoneses\nCartão para recado\nBandeja redonda 25 cm\nFinalizada com saco celofane",
+      "notes": "Ideal para até 2 pessoas. Pedido com mínimo de 48 horas de antecedência.",
+      "options": "Com vinho tinto — R$ 309,00\nCom espumante nacional — R$ 329,00\nCom cerveja 600 ml (1) — R$ 274,00\nCom suco integral 300 ml — R$ 269,00\nSem bebida — R$ 249,00",
+      "images": [
+        "assets/img/bandeja-celebrar-1.webp"
+      ],
+      "active": 1,
+      "featured": 1,
+      "sort_order": 28,
+      "source_page": 29
+    },
+    {
+      "id": 29,
+      "name": "Platter Compartilhar",
+      "slug": "platter-compartilhar",
+      "category": "vinhos-e-petiscos",
+      "price": 475,
+      "price_from": 1,
+      "description": "Queijo brie fracionado\nQueijo gouda\nQueijo prato\nPresunto de Parma\nPães de fermentação natural\nMini pão francês (opcional)\nBiscoito medalhão de queijo\nFlor de salame italiano\nFlor de peito de peru\nEspetinho caprese\nPatê de azeitonas\nFrutas da estação (3 tipos)\nCartão para recado\nBandeja MDF 32 cm\nFinalizada com saco celofane",
+      "notes": "Ideal para até 4 pessoas. Pedido com mínimo de 48 horas de antecedência.",
+      "options": "Com vinho chileno — R$ 535,00\nCom espumante nacional — R$ 550,00\nCom cerveja 600 ml (1) — R$ 500,00\nCom suco de uva integral 900 ml — R$ 495,00\nSem bebida — R$ 475,00",
+      "images": [
+        "assets/img/platter-compartilhar-1.webp"
+      ],
+      "active": 1,
+      "featured": 0,
+      "sort_order": 29,
+      "source_page": 30
+    },
+    {
+      "id": 30,
+      "name": "Cesta Premium",
+      "slug": "cesta-premium",
+      "category": "vinhos-e-petiscos",
+      "price": 659,
+      "price_from": 0,
+      "description": "Espumante Chandon Brut 750 ml (1)\nVinho tinto chileno 750 ml (1)\nCaixa Ferrero Rocher com 8 unidades (1)\nQueijo Minas frescal (1)\nBatata Pringles (1)\nAmendoins japoneses\nGeleia de pimenta\nMini tábua de frios\nSalame italiano\nAzeitonas verdes\nPalmito em conserva\nGoiabada cascão\nCartão para recado\nCaixa MDF 32x28 cm\nFinalizada com saco celofane",
+      "notes": "",
+      "options": "Opção com espumante nacional Salton 750 ml — R$ 568,00",
+      "images": [
+        "assets/img/cesta-premium-1.webp"
+      ],
+      "active": 1,
+      "featured": 1,
+      "sort_order": 30,
+      "source_page": 31
+    },
+    {
+      "id": 31,
+      "name": "Cesta Sublime",
+      "slug": "cesta-sublime",
+      "category": "vinhos-e-petiscos",
+      "price": 729,
+      "price_from": 0,
+      "description": "Arranjo de orquídea\nGarrafas de vinho rosé e tinto (2)\nCaixa Ferrero Rocher com 8 unidades\nSnacks (2 tipos)\nPão ciabatta recheado\nTábua de frios\nPetisqueira de amendoins\nMix nuts (castanhas)\nAzeitona recheada\nGeleia de frutas\nQueijo tipo gorgonzola fracionado\nQueijo tipo brie fracionado\nCartão para recado\nCaixa MDF 32x28 cm\nFinalizada com saco celofane",
+      "notes": "",
+      "options": "",
+      "images": [
+        "assets/img/cesta-sublime-1.webp",
+        "assets/img/cesta-sublime-2.webp"
+      ],
+      "active": 1,
+      "featured": 0,
+      "sort_order": 31,
+      "source_page": 32
+    },
+    {
+      "id": 32,
+      "name": "Cesta Requinte",
+      "slug": "cesta-requinte",
+      "category": "vinhos-e-petiscos",
+      "price": 760,
+      "price_from": 0,
+      "description": "Espumante Chandon Brut 750 ml (1)\nVinho tinto chileno 750 ml (1)\nCaixa Ferrero Rocher com 12 unidades (1)\nPeti Brie – Ile de France (1)\nQueijo gorgonzola (1)\nAmendoins japoneses\nGeleia de pimenta\nCopa lombo\nSalame italiano\nAzeitonas recheadas\nPalmito em conserva\nGoiabada cascão\nCartão para recado\nCaixa MDF 32x28 cm\nFinalizada com saco celofane",
+      "notes": "",
+      "options": "",
+      "images": [
+        "assets/img/cesta-requinte-1.webp"
+      ],
+      "active": 1,
+      "featured": 0,
+      "sort_order": 32,
+      "source_page": 33
+    }
+  ],
+  "extras": [
+    [
+      "Vasinho de flores (tipo kalachoe)",
+      45
+    ],
+    [
+      "Vaso de orquídea (cor pode variar)",
+      130
+    ],
+    [
+      "Foto tipo polaroid (unidade)",
+      8
+    ],
+    [
+      "Balão metalizado (sem escrita)",
+      25
+    ],
+    [
+      "Mini pelúcia coração (frases)",
+      20
+    ],
+    [
+      "Pelúcia coração 20 cm (frases)",
+      60
+    ],
+    [
+      "Canequinha esmaltada",
+      20
+    ],
+    [
+      "Caneca porcelana lisa",
+      40
+    ],
+    [
+      "Vinho tinto / rosé (a partir de)",
+      65
+    ],
+    [
+      "Cerveja tipo long neck",
+      20
+    ],
+    [
+      "Cerveja artesanal 600 ml",
+      35
+    ],
+    [
+      "Espumante nacional Salton 750 ml",
+      89
+    ],
+    [
+      "Espumante Chandon 750 ml",
+      190
+    ],
+    [
+      "Mini espumante nacional 187 ml",
+      30
+    ],
+    [
+      "Nutella 140 g",
+      25
+    ],
+    [
+      "Caixa Ferrero Rocher c/4 unid.",
+      25
+    ],
+    [
+      "Caixa Ferrero Rocher c/8 unid.",
+      25
+    ],
+    [
+      "Salaminho italiano",
+      25
+    ]
+  ]
+}
