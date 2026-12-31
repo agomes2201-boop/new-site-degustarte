@@ -11,7 +11,7 @@ widgetButtons.forEach(button => button.addEventListener('click', () => {
     const statuses = [...document.querySelectorAll('[data-widget-status]')];
     statuses.forEach(s => { s.textContent = 'Carregando conteúdo externo…'; });
     const script = document.createElement('script');
-    script.src = 'https://static.elfsight.com/platform/platform.js';
+    script.src = 'https://elfsightcdn.com/platform.js';
     script.async = true;
     script.addEventListener('load', () => {
         document.querySelectorAll('[data-widget-placeholder]').forEach(p => { p.hidden = true; });

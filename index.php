@@ -15,7 +15,7 @@ $canonical=$base.$path;$og=$base.($p?img($p):'/assets/img/bandeja-cafe-compartil
 $filtered=array_values(array_filter($all,fn($x)=>(!$cat||$x['category']===$cat)&&(!$q||str_contains(slugify($x['name'].' '.$x['description']),slugify($q)))));
 $sort=is_string($_GET['ordem']??null)?$_GET['ordem']:'';if($sort==='menor')usort($filtered,fn($a,$b)=>$a['price']<=>$b['price']);if($sort==='maior')usort($filtered,fn($a,$b)=>$b['price']<=>$a['price']);
 $org=['@context'=>'https://schema.org','@type'=>'LocalBusiness','@id'=>$base.'/#empresa','name'=>'Degustarte BH','url'=>$base,'image'=>$base.'/assets/img/logo.webp','telephone'=>'+55 31 99332-1520','address'=>['@type'=>'PostalAddress','streetAddress'=>'Rua Clarice Lispector, 81 – São João Batista','addressLocality'=>'Belo Horizonte','addressRegion'=>'MG','addressCountry'=>'BR'],'areaServed'=>'Belo Horizonte e região','sameAs'=>['https://www.instagram.com/degustartebh/']];
-?><!doctype html><html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title><?=e($title)?> | Degustarte BH</title><meta name="description" content="<?=e($desc)?>"><meta name="robots" content="<?=$notFound||$preview||$q||$sort?'noindex,follow':'index,follow'?>"><link rel="canonical" href="<?=e($canonical)?>"><meta property="og:type" content="<?=$p?'product':'website'?>"><meta property="og:locale" content="pt_BR"><meta property="og:site_name" content="Degustarte BH"><meta property="og:title" content="<?=e($title)?>"><meta property="og:description" content="<?=e($desc)?>"><meta property="og:image" content="<?=e($og)?>"><meta property="og:url" content="<?=e($canonical)?>"><meta name="twitter:card" content="summary_large_image"><meta name="theme-color" content="#682a35"><link rel="icon" href="/assets/img/logo.webp"><link rel="stylesheet" href="/assets/style.css?v=1"><link rel="stylesheet" href="/assets/catalogo-v2.css?v=2"><script type="application/ld+json"><?=jsonld($org)?></script><?php if($p):$schema=['@context'=>'https://schema.org','@type'=>'Product','name'=>$p['name'],'description'=>implode(', ',lines($p['description'])),'image'=>array_map(fn($i)=>$base.'/'.$i,gallery($p)),'brand'=>['@type'=>'Brand','name'=>'Degustarte BH'],'url'=>$canonical];if(!$p['price_from'])$schema['offers']=['@type'=>'Offer','priceCurrency'=>'BRL','price'=>(string)$p['price'],'url'=>$canonical];?><script type="application/ld+json"><?=jsonld($schema)?></script><?php endif;?><script defer src="/assets/site.js?v=2"></script></head><body>
+?><!doctype html><html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title><?=e($title)?> | Degustarte BH</title><meta name="description" content="<?=e($desc)?>"><meta name="robots" content="<?=$notFound||$preview||$q||$sort?'noindex,follow':'index,follow'?>"><link rel="canonical" href="<?=e($canonical)?>"><meta property="og:type" content="<?=$p?'product':'website'?>"><meta property="og:locale" content="pt_BR"><meta property="og:site_name" content="Degustarte BH"><meta property="og:title" content="<?=e($title)?>"><meta property="og:description" content="<?=e($desc)?>"><meta property="og:image" content="<?=e($og)?>"><meta property="og:url" content="<?=e($canonical)?>"><meta name="twitter:card" content="summary_large_image"><meta name="theme-color" content="#682a35"><link rel="icon" href="/assets/img/logo.webp"><link rel="stylesheet" href="/assets/style.css?v=1"><link rel="stylesheet" href="/assets/catalogo-v2.css?v=2"><script type="application/ld+json"><?=jsonld($org)?></script><?php if($p):$schema=['@context'=>'https://schema.org','@type'=>'Product','name'=>$p['name'],'description'=>implode(', ',lines($p['description'])),'image'=>array_map(fn($i)=>$base.'/'.$i,gallery($p)),'brand'=>['@type'=>'Brand','name'=>'Degustarte BH'],'url'=>$canonical];if(!$p['price_from'])$schema['offers']=['@type'=>'Offer','priceCurrency'=>'BRL','price'=>(string)$p['price'],'url'=>$canonical];?><script type="application/ld+json"><?=jsonld($schema)?></script><?php endif;?><script defer src="/assets/site.js?v=3"></script></head><body>
 <a class="skip" href="#main">Pular para conteúdo</a><div class="topline">Feito com carinho em Belo Horizonte <span>·</span> Entregas em BH e região</div>
 <header class="header"><div class="nav wrap"><a class="brand" href="/" aria-label="Degustarte BH — início"><img src="/assets/img/logo.webp" width="55" height="55" alt=""><span>Degustarte<small>CESTAS, BOX E PRESENTES</small></span></a><button class="menu-btn" type="button" aria-controls="menu" aria-expanded="false">Menu ☰</button><nav id="menu" aria-label="Principal"><a href="/">Início</a><a href="/catalogo">Catálogo</a><a href="/sobre-nos">Sobre nós</a><a href="/pagamentos-e-entregas">Entregas</a><a href="/contato">Contato</a></nav><a class="button small nav-cta" href="<?=e(wa())?>" target="_blank" rel="noopener">Encomendar ↗</a></div></header>
 <main id="main">
@@ -26,12 +26,29 @@ $org=['@context'=>'https://schema.org','@type'=>'LocalBusiness','@id'=>$base.'/#
 <section class="wrap section featured"><div class="section-head"><div><div class="eyebrow">ESCOLHAS DO ATELIÊ</div><h2>Detalhes que encantam.</h2></div><a class="text-link" href="/catalogo">Catálogo completo ↗</a></div><div class="product-grid"><?php foreach(array_slice(array_values(array_filter($all,fn($x)=>$x['featured'])),0,6) as $x)card($x);?></div></section>
 <section class="story"><div class="wrap story-grid"><img loading="lazy" src="/assets/img/cesta-cafe-com-flor-1.webp" width="600" height="600" alt="Cesta de café com arranjo de flores"><div><div class="eyebrow">NOSSO ATELIÊ</div><h2>O presente é mais do que a cesta.</h2><p>É uma maneira de estar perto, agradecer, celebrar e demonstrar carinho. A Degustarte cria presentes autorais, bem ornamentados e com produtos selecionados.</p><a class="button outline" href="/sobre-nos">Conheça a Degustarte</a></div></div></section>
 <section class="wrap section social social-v2" id="avaliacoes">
-<div class="eyebrow">QUEM RECEBE, SENTE</div><h2>O que dizem nossos clientes</h2>
-<p>Conheça as experiências de quem já presenteou com a Degustarte.</p>
-<?php if(!empty($set['reviews_id'])):?>
-<div class="social-widget" data-social-widget><div class="widget-placeholder" data-widget-placeholder><p>Exiba as avaliações do Google sem sair do nosso site.</p><button type="button" class="button small" data-load-widgets>Exibir avaliações do Google</button><p class="muted" data-widget-status role="status">Ao ativar, serão carregadas as integrações externas configuradas (Google e/ou Instagram) pela Elfsight.</p></div><div class="elfsight-app-<?=e($set['reviews_id'])?>" data-elfsight-app-lazy></div></div>
-<?php endif;?>
-<a class="button outline" href="https://www.google.com/maps/search/?api=1&amp;query=Degustarte%20BH" target="_blank" rel="noopener">Encontrar no Google ↗</a>
+
+    <div class="eyebrow">QUEM RECEBE, SENTE</div>
+
+    <h2>O que dizem nossos clientes</h2>
+
+    <p>Conheça as experiências de quem já presenteou
+       com a Degustarte.</p>
+
+    <?php if (!empty($set['reviews_id'])): ?>
+
+        <div class="elfsight-app-<?=e($set['reviews_id'])?>"
+             data-elfsight-app-lazy>
+        </div>
+
+    <?php endif; ?>
+
+    <a class="button outline"
+       href="https://www.google.com/maps/search/?api=1&amp;query=Degustarte%20BH"
+       target="_blank"
+       rel="noopener">
+        Encontrar no Google ↗
+    </a>
+
 </section>
 <section class="wrap section social social-v2" id="instagram">
 <div class="eyebrow">ACOMPANHE NOSSO DIA A DIA</div><h2>Um pouco mais de afeto no seu feed.</h2><p><a class="text-link" href="https://www.instagram.com/degustartebh/" target="_blank" rel="noopener">@degustartebh ↗</a></p>
