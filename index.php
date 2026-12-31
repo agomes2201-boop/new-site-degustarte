@@ -130,8 +130,6 @@ $org=['@context'=>'https://schema.org','@type'=>'LocalBusiness','@id'=>$base.'/#
 
     <h2>Fale conosco pelo WhatsApp</h2>
 
-    <h3>WhatsApp</h3>
-
 <p>(31) 99332-1520</p>
 
 <a class="button whatsapp-button"
