@@ -72,7 +72,7 @@ $org=['@context'=>'https://schema.org','@type'=>'LocalBusiness','@id'=>$base.'/#
 
 <section class="wrap section story-grid">
 
-    <img src="/assets/img/cesta-cafe-com-flor-1.webp"
+    <img src="/assets/img/chefa.png"
          width="600"
          height="600"
          alt="Cesta artesanal Degustarte BH com flores">
@@ -82,9 +82,10 @@ $org=['@context'=>'https://schema.org','@type'=>'LocalBusiness','@id'=>$base.'/#
         <h2>Presentear é uma forma de carinho.</h2>
 
         <p>
-            A Degustarte nasceu com a proposta de transformar 
-            sentimentos em presentes e tornar momentos especiais 
-            ainda mais significativos.
+            Desenvolvida por M° Cecília, a DEGUSTARTE BH é especializada na elaboração e montagem de cestas e box personalizados para todas as ocasiões.
+            O projeto surgiu com a necessidade de explorar e diversificar esse nicho de mercado personalíssimo para pessoas que prezam por qualidade, bom gosto e sofisticação.
+            A proposta principal é entregar cestas e box's bem ornamentados, com muita delicadeza e produtos de qualidade.
+            Nossa missão é levar amor, carinho e sorrisos em forma de presentes.
         </p>
 
         <p>
