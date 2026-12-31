@@ -1,6 +1,6 @@
 <?php
 declare(strict_types=1);
-const CATS=['cafe-da-manha'=>'CAFÉ DA MANHÃ','cestas-de-chocolate'=>'Chocolates','cervejas-e-petiscos'=>'Cervejas e petiscos','vinhos-e-petiscos'=>'Vinhos e espumantes'];
+const CATS=['cafe-da-manha'=>'CAFÉ DA MANHÃ/TARDE','cestas-de-chocolate'=>'CHOCOLATES','cervejas-e-petiscos'=>'CERVEJAS','vinhos-e-petiscos'=>'VINHOS E ESPUMANTES'];
 const CAT_IMAGES=['cafe-da-manha'=>'bandeja-cafe-compartilhar-g-1.webp','cestas-de-chocolate'=>'chocolate-com-flores-1.webp','cervejas-e-petiscos'=>'box-happy-hour-1.webp','vinhos-e-petiscos'=>'cesta-premium-1.webp'];
 const PHONE='5531993321520';
 $config=is_file(__DIR__.'/config.php')? require __DIR__.'/config.php':null;
